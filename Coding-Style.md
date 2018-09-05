@@ -2,17 +2,17 @@
 
 ```
 /**
-* SL2-63S developed by SL2-63S team
+* xxxx developed by xxxx team
 *
-* Copyright 2004 by DSC Development Center, Samsung Techwin, Co., LTD.,
-* 145-3 Sangdaewon 1, Jungwon, Sungnam, Kyungki, Korea.
+* Copyright 201x by xxxx, xxxx, Co., LTD.,
+* [address].
 * All rights reserved.
 *
 * This software is the confidential and proprietary information
-* of Samsung Techwin Co., LTD. ("Confidential Information"). You
+* of [company name]. ("Confidential Information"). You
 * shall not disclose such Confidential Information and shall use
 * it only in accordance with the terms of the license agreement
-* you entered into with Samsung.
+* you entered into with [company name].
 */
 ```
 
@@ -25,7 +25,7 @@
 * @brief This file contains the routine which counts the number of occurrence of
 each C keyword.
 *
-* @author Joon Sung Hong (3416-0419, jshong\@swc.sec.samsung.co.kr)
+* @author xxxx (xxxx@xxx.xxx)
 * @version 1.2
 *
 * $Log:$
@@ -43,7 +43,7 @@ each C keyword.
 * @param iMax [in] The maximum index of keyword table
 * @return The index of a table. .1 if failed to find a word
 *
-* @author Kim dong su
+* @author xxxx
 * @note This function finds a word in a table. (No side effects)
 */
 int
